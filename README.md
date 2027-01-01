@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tejseh406/leetcode-dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Tejseh406/leetcode-dsa/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Tejseh406/leetcode-dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0229-majority-element-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Tejseh406/leetcode-dsa/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Tejseh406/leetcode-dsa/tree/master/0146-lru-cache) |
+| [0229-majority-element-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0229-majority-element-ii) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -130,4 +132,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Tejseh406/leetcode-dsa/tree/master/0572-subtree-of-another-tree) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Tejseh406/leetcode-dsa/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
